@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "hue-bot-lights",
+  "name": "Hue Bot Lights",
+  "version": "0.1.0",
+  "description": "An Orca plugin that gives each Orca bot its own Philips Hue bulb, so you can see which agent is working, waiting or done from anywhere in the room. Colour, brightness and motion are configurable per status.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "hue-bot-lights",
+        "title": "HUE BOT LIGHTS",
+        "icon": "lightbulb",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+.orca/*
+# Orca's type declarations are committed so CI can type-check without the Orca app installed.
+!.orca/types/
